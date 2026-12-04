@@ -5,79 +5,85 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#F4F6F9;
+    /* 색감: "아침 햇살" (2026-12-04) — 따뜻한 크림 배경 + 해돋이 주황. 유리(초록)·불리(빨강)는 그대로 */
+    --bg:#FFF8EF;
+    --glow:#FFE2C2;
     --surface:#FFFFFF;
-    --surface-2:#EAEEF3;
-    --ink:#171F2E;
-    --ink-muted:#5B6577;
-    --border:#D9E0E8;
-    --accent:#2A46B8;
-    --accent-ink:#152E8C;
-    --accent-soft:#E7ECFC;
+    --surface-2:#FDF1E4;
+    --ink:#2B1D14;
+    --ink-muted:#76604F;
+    --border:#F0DFCB;
+    --accent:#D2531F;
+    --accent-ink:#A3401A;
+    --accent-soft:#FFEBD9;
     --good:#177A50;
     --good-soft:#E3F5EC;
     --bad:#B23A3A;
     --bad-soft:#FBEAEA;
     --warn:#93650B;
     --warn-soft:#FBF1DD;
-    --rank1:#8A6423;
-    --focus:#2A46B8;
-    --shadow: 0 1px 2px rgba(23,31,46,0.06), 0 8px 24px -12px rgba(23,31,46,0.18);
-    --card-bronze:#FAF6EC; --card-bronze-border:#DCC79A; --card-bronze-accent:#8A6423;
-    --card-gray:#F1F2F4; --card-gray-border:#D3D8E1; --card-gray-accent:#333D52;
-    --card-burgundy:#F8F0F1; --card-burgundy-border:#D9AEB4; --card-burgundy-accent:#7A2E39;
-    --print-accent:#7A2E39; --print-accent-hover:#8F3846;
+    --rank1:#B0561C;
+    --focus:#D2531F;
+    --shadow: 0 1px 2px rgba(90,50,20,0.06), 0 8px 24px -12px rgba(90,50,20,0.20);
+    --card-bronze:#FFF2D9; --card-bronze-border:#F1D49E; --card-bronze-accent:#E39A2D;
+    --card-gray:#FFF0E5; --card-gray-border:#F3D2BC; --card-gray-accent:#E8622F;
+    --card-burgundy:#FFEEE8; --card-burgundy-border:#F1C3B4; --card-burgundy-accent:#C4472A;
+    --print-accent:#C4472A; --print-accent-hover:#D45736;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --bg:#0F1420;
-      --surface:#171E2B;
-      --surface-2:#1F2735;
-      --ink:#E8ECF2;
-      --ink-muted:#94A0B4;
-      --border:#2B3446;
-      --accent:#7B93F0;
-      --accent-ink:#AEC0FF;
-      --accent-soft:#20294A;
+      --bg:#1A1410;
+      --glow:#3A2416;
+      --surface:#241C16;
+      --surface-2:#2E241C;
+      --ink:#F4EAE0;
+      --ink-muted:#B8A594;
+      --border:#3E3127;
+      --accent:#E2672F;
+      --accent-ink:#FFB48C;
+      --accent-soft:#3A2418;
       --good:#57C793;
       --good-soft:#123326;
       --bad:#F0837C;
       --bad-soft:#3A1E1F;
       --warn:#E3B45B;
       --warn-soft:#3A2E14;
-      --rank1:#D8B672;
+      --rank1:#F0B866;
+      --focus:#FF8A57;
       --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -12px rgba(0,0,0,0.6);
-      --card-bronze:#211B0F; --card-bronze-border:#4A3D22; --card-bronze-accent:#D8B672;
-      --card-gray:#191F2A; --card-gray-border:#2E3746; --card-gray-accent:#93A2C0;
-      --card-burgundy:#241519; --card-burgundy-border:#4A2A31; --card-burgundy-accent:#D68C97;
+      --card-bronze:#261E10; --card-bronze-border:#4D3C1E; --card-bronze-accent:#F0B866;
+      --card-gray:#271B14; --card-gray-border:#4A3326; --card-gray-accent:#FF8A57;
+      --card-burgundy:#2A1915; --card-burgundy-border:#50302A; --card-burgundy-accent:#F29A82;
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0F1420;
-    --surface:#171E2B;
-    --surface-2:#1F2735;
-    --ink:#E8ECF2;
-    --ink-muted:#94A0B4;
-    --border:#2B3446;
-    --accent:#7B93F0;
-    --accent-ink:#AEC0FF;
-    --accent-soft:#20294A;
+    --bg:#1A1410;
+    --glow:#3A2416;
+    --surface:#241C16;
+    --surface-2:#2E241C;
+    --ink:#F4EAE0;
+    --ink-muted:#B8A594;
+    --border:#3E3127;
+    --accent:#E2672F;
+    --accent-ink:#FFB48C;
+    --accent-soft:#3A2418;
     --good:#57C793;
     --good-soft:#123326;
     --bad:#F0837C;
     --bad-soft:#3A1E1F;
     --warn:#E3B45B;
     --warn-soft:#3A2E14;
-    --rank1:#D8B672;
+    --rank1:#F0B866;
+    --focus:#FF8A57;
     --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -12px rgba(0,0,0,0.6);
-    --card-bronze:#211B0F; --card-bronze-border:#4A3D22; --card-bronze-accent:#D8B672;
-    --card-gray:#191F2A; --card-gray-border:#2E3746; --card-gray-accent:#93A2C0;
-    --card-burgundy:#241519; --card-burgundy-border:#4A2A31; --card-burgundy-accent:#D68C97;
+    --card-bronze:#261E10; --card-bronze-border:#4D3C1E; --card-bronze-accent:#F0B866;
+    --card-gray:#271B14; --card-gray-border:#4A3326; --card-gray-accent:#FF8A57;
+    --card-burgundy:#2A1915; --card-burgundy-border:#50302A; --card-burgundy-accent:#F29A82;
   }
 
   *{box-sizing:border-box;}
   body{
-    background:var(--bg);
+    background:radial-gradient(ellipse 900px 420px at 50% -80px, var(--glow) 0%, transparent 70%) no-repeat, var(--bg);
     color:var(--ink);
     font-family:'IBM Plex Sans KR', 'Pretendard', -apple-system, sans-serif;
     padding-inline:16px;
@@ -129,6 +135,17 @@
     background:linear-gradient(180deg, var(--card-burgundy) 0%, var(--surface) 260px);
     border-color:var(--card-burgundy-border); border-top-color:var(--card-burgundy-accent);
   }
+
+  .pick-link{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    background:var(--accent-soft); border:1px solid var(--card-gray-border); border-radius:14px;
+    padding:14px 18px; color:var(--accent-ink); font-size:.92rem; font-weight:600;
+  }
+  .pick-link a{
+    color:#fff; background:var(--accent); padding:8px 16px; border-radius:9px;
+    text-decoration:none; font-weight:700; white-space:nowrap;
+  }
+  .pick-link a:hover{filter:brightness(1.08);}
 
   .privacy{
     font-size:.78rem; color:var(--ink-muted); background:var(--surface-2);
@@ -373,6 +390,11 @@
     <div class="empty" id="compareEmpty">선택된 대학이 없습니다. 위에서 대학과 모집단위를 선택하면 바로 표에 나타납니다.</div>
     <div class="print-only print-footer">이투스교육평가연구소X고랩</div>
   </section>
+
+  <div class="pick-link no-print">
+    <span>각 대학별 환산 점수 기준 비교가 궁금하다면?</span>
+    <a href="https://www.abc.co.kr/high/regularAipick.do" target="_blank" rel="noopener">'정시Pick' 바로가기 →</a>
+  </div>
 
   <p class="privacy">이 페이지는 통계 및 서비스 개선을 위해 입력하신 점수 구간과 조회한 대학·모집단위 정보를 브라우저별 익명 식별자로 저장합니다. 이름, 연락처 등 개인을 알아볼 수 있는 정보는 수집하지 않습니다. 계산 결과는 2027학년도 가채점 예상 자료를 바탕으로 한 참고용 근사치이며, 최종 표준점수·백분위 및 대학별 최종 반영방식은 성적 발표 후 공식 자료를 확인하시기 바랍니다.</p>
 
